@@ -1,0 +1,12 @@
+h1 {
+  color: #1e90ff;
+}
+
+a {
+  color: #0088cc;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
